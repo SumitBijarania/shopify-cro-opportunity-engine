@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F5F6F3;
+  color: #12182B;
+}
+
+.evidence-pin {
+  position: relative;
+  padding-left: 1.1rem;
+}
+.evidence-pin::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: currentColor;
+  opacity: 0.55;
+}
+
+.stamp-ring {
+  background: conic-gradient(var(--stamp-color, #B8862F) calc(var(--stamp-pct, 0) * 1%), #E4E6E1 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
